@@ -14,11 +14,11 @@ Save each recording with the **file name** shown (for example `1a2b3c4d5e.m4a`; 
 | `4afa71ffb3` | 안녕 | an-nyeong | example in the note for: hola |  |
 | `36a105b89a` | 하세요 | ha-se-yo | example in the note for: hola |  |
 | `4a96ffc75b` | 안녕! | an-nyeong! | hola (a un amigo) |  |
-| `1bf6f88ffd` | 저는 서연이에요. | jeo-neun seo-yeo-ni-e-yo. | soy {Minjun/Seoyeon} |  |
-| `865eda8c21` | 서연이에요. | seo-yeo-ni-e-yo. | part of: soy {Minjun/Seoyeon} |  |
-| `34dbf9e963` | 저는 | jeo-neun | example in the note for: soy {Minjun/Seoyeon} |  |
-| `42072be3da` | 저 | jeo | example in the note for: soy {Minjun/Seoyeon} |  |
-| `d34bc087db` | 이에요 | i-e-yo | example in the note for: soy {Minjun/Seoyeon} |  |
+| `1bf6f88ffd` | 저는 서연이에요. | jeo-neun seo-yeo-ni-e-yo. | soy Seoyeon |  |
+| `865eda8c21` | 서연이에요. | seo-yeo-ni-e-yo. | part of: soy Seoyeon |  |
+| `34dbf9e963` | 저는 | jeo-neun | example in the note for: soy Seoyeon |  |
+| `42072be3da` | 저 | jeo | example in the note for: soy Seoyeon |  |
+| `d34bc087db` | 이에요 | i-e-yo | example in the note for: soy Seoyeon |  |
 | `3cab15cd8a` | 이름이 뭐예요? | i-reu-mi mwo-ye-yo? | ¿cómo te llamas? |  |
 | `9aa18e5071` | 이름 | i-reum | example in the note for: ¿cómo te llamas? |  |
 | `75a8734274` | 뭐예요 | mwo-ye-yo | example in the note for: ¿cómo te llamas? |  |
@@ -45,7 +45,7 @@ Save each recording with the **file name** shown (for example `1a2b3c4d5e.m4a`; 
 | `d79eba70db` | 주무세요 | ju-mu-se-yo | example in the note for: buenas noches (al ir a dormir) |  |
 | `b480354e55` | 잘 자 | jal ja | example in the note for: buenas noches (al ir a dormir) |  |
 | `eefe557dcd` | 잘 자! | jal ja! | que duermas bien (a un amigo) |  |
-| `3ca9da48ee` | 안녕하세요! 저는 서연이에요. | an-nyeong-ha-se-yo! jeo-neun seo-yeo-ni-e-yo. | conversation: ¡Hola! Soy {Minjun/Seoyeon}. |  |
+| `3ca9da48ee` | 안녕하세요! 저는 서연이에요. | an-nyeong-ha-se-yo! jeo-neun seo-yeo-ni-e-yo. | conversation: ¡Hola! Soy Seoyeon. |  |
 | `600e332e0e` | 만나서 반가워요. 저는 지민이에요. | man-na-seo ban-ga-wo-yo. jeo-neun ji-mi-ni-e-yo. | conversation: Mucho gusto. Soy Jimin. |  |
 | `b7772e28c0` | 나중에 봐요! | na-jung-e bwa-yo! | conversation: ¡Nos vemos luego! |  |
 | `e0c01932b7` | 네, 안녕히 가세요! | ne, an-nyeong-hi ga-se-yo! | conversation: Sí, ¡adiós! |  |
@@ -294,7 +294,7 @@ Save each recording with the **file name** shown (for example `1a2b3c4d5e.m4a`; 
 | `88ad4257af` | 배고파요. | bae-go-pa-yo. | tengo hambre |  |
 | `61569786db` | 배 | bae | example in the note for: tengo hambre |  |
 | `da9c34f054` | 고파요 | go-pa-yo | example in the note for: tengo hambre |  |
-| `513f7ba7ea` | 배불러요. | bae-bul-leo-yo. | estoy {lleno/llena} |  |
+| `513f7ba7ea` | 배불러요. | bae-bul-leo-yo. | estoy llena |  |
 | `80646efc2a` | 건배! | geon-bae! | ¡salud! |  |
 | `1fc116506d` | 계산해 주세요. | gye-san-hae ju-se-yo. | la cuenta, por favor |  |
 | `8dc029168d` | 뭐 먹을래요? | mwo meo-geul-lae-yo? | conversation: ¿Qué vas a comer? |  |
@@ -412,7 +412,7 @@ Save each recording with the **file name** shown (for example `1a2b3c4d5e.m4a`; 
 | `a39fb8b806` | 제 | je | example in the note for: ¿dónde está mi maleta? |  |
 | `4b791297d0` | 환전 어디서 해요? | hwan-jeon eo-di-seo hae-yo? | ¿dónde puedo cambiar dinero? |  |
 | `c740b6391b` | 공항버스 | gong-hang-beo-seu | el autobús del aeropuerto |  |
-| `cb5447bcd6` | 어서 오세요. | eo-seo o-se-yo. | {>bienvenido/bienvenida} |  |
+| `cb5447bcd6` | 어서 오세요. | eo-seo o-se-yo. | bienvenido |  |
 | `b43d87ef83` | 한국은 처음이에요. | han-gu-geun cheo-eu-mi-e-yo. | es mi primera vez en Corea |  |
 | `14fac55074` | 처음 | cheo-eum | example in the note for: es mi primera vez en Corea |  |
 | `194f5036ce` | 유심 어디서 사요? | yu-shim eo-di-seo sa-yo? | ¿dónde puedo comprar una tarjeta SIM? |  |
@@ -429,7 +429,7 @@ Save each recording with the **file name** shown (for example `1a2b3c4d5e.m4a`; 
 |---|---|---|---|---|
 | `62724686c2` | 예약했어요. | ye-ya-kae-sseo-yo. | tengo una reservación |  |
 | `17f4b4781b` | 예약 | ye-yak | example in the note for: tengo una reservación |  |
-| `3f3f31579c` | 서연 이름으로 예약했어요. | seo-yeon i-reu-meu-ro ye-ya-kae-sseo-yo. | está a nombre de {Minjun/Seoyeon} |  |
+| `3f3f31579c` | 서연 이름으로 예약했어요. | seo-yeon i-reu-meu-ro ye-ya-kae-sseo-yo. | está a nombre de Seoyeon |  |
 | `59ac13a19b` | 방 있어요? | bang i-sseo-yo? | ¿tiene una habitación? |  |
 | `8ad094bafe` | 이틀이요. | i-teu-ri-yo. | por dos noches |  |
 | `b7ea7c912c` | 이틀 | i-teul | example in the note for: por dos noches |  |
@@ -446,7 +446,7 @@ Save each recording with the **file name** shown (for example `1a2b3c4d5e.m4a`; 
 | `d317a67cad` | 체크아웃 몇 시예요? | che-keu-a-un myeot sshi-ye-yo? | ¿a qué hora es la salida? |  |
 | `997c426641` | 짐 좀 맡아 주세요. | jim jom ma-ta ju-se-yo. | ¿me puede guardar el equipaje? |  |
 | `60ed3ef5f7` | 방 청소해 주세요. | bang cheong-so-hae ju-se-yo. | limpie el cuarto, por favor |  |
-| `d45e9d4b02` | 안녕하세요. 서연 이름으로 예약했어요. | an-nyeong-ha-se-yo. seo-yeon i-reu-meu-ro ye-ya-kae-sseo-yo. | conversation: Hola. Tengo una reservación a nombre de {Minjun/Seoyeon}. |  |
+| `d45e9d4b02` | 안녕하세요. 서연 이름으로 예약했어요. | an-nyeong-ha-se-yo. seo-yeon i-reu-meu-ro ye-ya-kae-sseo-yo. | conversation: Hola. Tengo una reservación a nombre de Seoyeon. |  |
 | `304b77840b` | 네, 이틀 맞으세요? | ne, i-teul ma-jeu-se-yo? | conversation: Sí, dos noches, ¿verdad? |  |
 | `8cbb5b62b5` | 네. 조식 포함이에요? | ne. jo-shik po-ha-mi-e-yo? | conversation: Sí. ¿Incluye el desayuno? |  |
 | `64172adc14` | 네, 일곱 시부터예요. 방은 오 층이에요. | ne, il-gop sshi-bu-teo-ye-yo. bang-eun o cheung-i-e-yo. | conversation: Sí, desde las siete. Su cuarto está en el quinto piso. |  |
@@ -455,20 +455,20 @@ Save each recording with the **file name** shown (for example `1a2b3c4d5e.m4a`; 
 
 | File name | Coreano | Pronunciación | Significado | Recorded |
 |---|---|---|---|---|
-| `7415df3b58` | 멕시코 사람이에요. | mek-sshi-ko sa-ra-mi-e-yo. | soy {mexicano/mexicana} |  |
-| `f7de847921` | 사람 | sa-ram | example in the note for: soy {mexicano/mexicana} |  |
-| `6eeb6e91cc` | 콜롬비아 사람 | kol-lom-bi-a sa-ram | example in the note for: soy {mexicano/mexicana} |  |
+| `7415df3b58` | 멕시코 사람이에요. | mek-sshi-ko sa-ra-mi-e-yo. | soy mexicana |  |
+| `f7de847921` | 사람 | sa-ram | example in the note for: soy mexicana |  |
+| `6eeb6e91cc` | 콜롬비아 사람 | kol-lom-bi-a sa-ram | example in the note for: soy mexicana |  |
 | `33d3d5f0a8` | 한국 사람 | han-guk ssa-ram | una persona coreana |  |
 | `6803fe945c` | 어디 살아요? | eo-di sa-ra-yo? | ¿dónde vives? |  |
 | `57ab9075f1` | 서울에 살아요. | seo-u-re sa-ra-yo. | vivo en Seúl |  |
 | `3bb6e7fd14` | 무슨 일 해요? | mu-seun nil hae-yo? | ¿a qué te dedicas? |  |
 | `71308cc92c` | 무슨 닐 해요 | mu-seun nil hae-yo | example in the note for: ¿a qué te dedicas? |  |
 | `09918d66b7` | 학생이에요. | hak-ssaeng-i-e-yo. | soy estudiante |  |
-| `14320411eb` | 선생님이에요. | seon-saeng-ni-mi-e-yo. | soy {maestro/maestra} |  |
-| `620be22377` | 선생님 | seon-saeng-nim | example in the note for: soy {maestro/maestra} |  |
+| `14320411eb` | 선생님이에요. | seon-saeng-ni-mi-e-yo. | soy maestra |  |
+| `620be22377` | 선생님 | seon-saeng-nim | example in the note for: soy maestra |  |
 | `0638f7fbe2` | 회사에 다녀요. | hoe-sa-e da-nyeo-yo. | trabajo en una empresa |  |
-| `e49aa97ef5` | 결혼했어요. | gyeol-hon-hae-sseo-yo. | estoy {casado/casada} |  |
-| `407cbc321a` | 결혼 안 했어요. | gyeol-hon an hae-sseo-yo. | no estoy {casado/casada} |  |
+| `e49aa97ef5` | 결혼했어요. | gyeol-hon-hae-sseo-yo. | estoy casada |  |
+| `407cbc321a` | 결혼 안 했어요. | gyeol-hon an hae-sseo-yo. | no estoy casada |  |
 | `0be35ba3a2` | 한국어를 배우고 있어요. | han-gu-geo-reul bae-u-go i-sseo-yo. | estoy aprendiendo coreano |  |
 | `c605df0caa` | 배우고 있어요. | bae-u-go i-sseo-yo. | part of: estoy aprendiendo coreano |  |
 | `cc16709fdd` | 배우다 | bae-u-da | example in the note for: estoy aprendiendo coreano |  |
@@ -477,9 +477,9 @@ Save each recording with the **file name** shown (for example `1a2b3c4d5e.m4a`; 
 | `51d37ac1ae` | 좋아해요 | jo-a-hae-yo | example in the note for: me gustan las series coreanas |  |
 | `3d02685ac2` | 취미가 뭐예요? | chwi-mi-ga mwo-ye-yo? | ¿cuál es tu pasatiempo? |  |
 | `606f213aad` | 한국어 잘하시네요! 무슨 일 해요? | han-gu-geo jal-ha-shi-ne-yo! mu-seun nil hae-yo? | conversation: ¡Qué bien hablas coreano! ¿A qué te dedicas? |  |
-| `3b4ae96afc` | 선생님이에요. 그리고 한국어를 배우고 있어요. | seon-saeng-ni-mi-e-yo. geu-ri-go han-gu-geo-reul bae-u-go i-sseo-yo. | conversation: Soy {maestro/maestra}. Y estoy aprendiendo coreano. |  |
-| `f2b6ca2ef5` | 결혼했어요? | gyeol-hon-hae-sseo-yo? | conversation: ¿Estás {>casado/casada}? |  |
-| `fdb0f7ed5c` | 아니요, 결혼 안 했어요. | a-ni-yo, gyeol-hon an hae-sseo-yo. | conversation: No, no estoy {casado/casada}. |  |
+| `3b4ae96afc` | 선생님이에요. 그리고 한국어를 배우고 있어요. | seon-saeng-ni-mi-e-yo. geu-ri-go han-gu-geo-reul bae-u-go i-sseo-yo. | conversation: Soy maestra. Y estoy aprendiendo coreano. |  |
+| `f2b6ca2ef5` | 결혼했어요? | gyeol-hon-hae-sseo-yo? | conversation: ¿Estás casado? |  |
+| `fdb0f7ed5c` | 아니요, 결혼 안 했어요. | a-ni-yo, gyeol-hon an hae-sseo-yo. | conversation: No, no estoy casada. |  |
 
 ## Unidad 15 · La familia
 
@@ -507,7 +507,7 @@ Save each recording with the **file name** shown (for example `1a2b3c4d5e.m4a`; 
 | `efbbdff419` | 네 명이에요. | ne myeong-i-e-yo. | somos cuatro |  |
 | `361ea22541` | 이건 우리 가족이에요. | i-geon u-ri ga-jo-gi-e-yo. | conversation: Esta es mi familia. |  |
 | `194c31d199` | 네 명이에요. 엄마, 아빠, 오빠, 그리고 저. | ne myeong-i-e-yo. eom-ma, a-ppa, o-ppa, geu-ri-go jeo. | conversation: Somos cuatro. Mi mamá, mi papá, mi hermano mayor y yo. |  |
-| `665c5aad82` | 민준 씨는요? | min-jun sshi-neun-nyo? | conversation: ¿Y tú, {>Minjun/Seoyeon}? |  |
+| `665c5aad82` | 민준 씨는요? | min-jun sshi-neun-nyo? | conversation: ¿Y tú, Minjun? |  |
 | `d8d867b6b7` | 저는 동생이 하나 있어요. | jeo-neun dong-saeng-i ha-na i-sseo-yo. | conversation: Yo tengo un hermano menor. |  |
 | `116251aa2c` | 아, 그렇구나. | a, geu-reo-ku-na. | conversation: Ah, ya veo. |  |
 
@@ -534,7 +534,7 @@ Save each recording with the **file name** shown (for example `1a2b3c4d5e.m4a`; 
 | `e0446b5e1f` | 같이 가요. | ga-chi ga-yo. | vamos juntos |  |
 | `65683add00` | 같이 | ga-chi | example in the note for: vamos juntos |  |
 | `1970ef0edc` | 가치 | ga-chi | example in the note for: vamos juntos |  |
-| `0d98ddbc6a` | 바빠요. | ba-ppa-yo. | estoy {ocupado/ocupada} |  |
+| `0d98ddbc6a` | 바빠요. | ba-ppa-yo. | estoy ocupada |  |
 | `8cb6860452` | 재미있어요. | jae-mi-i-sseo-yo. | es divertido |  |
 | `dea105f4f4` | 재미없어요 | jae-mi-eop-sseo-yo | example in the note for: es divertido |  |
 | `b09d3dbf7c` | 재미없어요. | jae-mi-eop-sseo-yo. | es aburrido |  |
@@ -572,7 +572,7 @@ Save each recording with the **file name** shown (for example `1a2b3c4d5e.m4a`; 
 | `e8edc07283` | 생일이 언제예요? | saeng-i-ri eon-je-ye-yo? | ¿cuándo es tu cumpleaños? |  |
 | `43b9441a86` | 목요일이에요. | mo-gyo-i-ri-e-yo. | conversation: Es jueves. |  |
 | `a37d7bfc20` | 토요일에 시간 있어요? | to-yo-i-re shi-gan i-sseo-yo? | conversation: ¿Tienes tiempo el sábado? |  |
-| `c615307e98` | 토요일에는 바빠요. 일요일은 어때요? | to-yo-i-re-neun ba-ppa-yo. i-ryo-i-reun eo-ttae-yo? | conversation: El sábado estoy {ocupado/ocupada}. ¿Qué tal el domingo? |  |
+| `c615307e98` | 토요일에는 바빠요. 일요일은 어때요? | to-yo-i-re-neun ba-ppa-yo. i-ryo-i-reun eo-ttae-yo? | conversation: El sábado estoy ocupada. ¿Qué tal el domingo? |  |
 | `8eade68de2` | 좋아요! 일요일에 만나요. | jo-a-yo! i-ryo-i-re man-na-yo. | conversation: ¡Bien! Nos vemos el domingo. |  |
 
 ## Unidad 18 · La hora
@@ -643,23 +643,23 @@ Save each recording with the **file name** shown (for example `1a2b3c4d5e.m4a`; 
 | `7c911a6a31` | 기뻐요. | gi-ppeo-yo. | estoy feliz |  |
 | `5f5be8c829` | 기분이 좋아요. | gi-bu-ni jo-a-yo. | estoy de buen humor |  |
 | `f0d462f9bf` | 기분 | gi-bun | example in the note for: estoy de buen humor |  |
-| `7fa0d8e096` | 피곤해요. | pi-gon-hae-yo. | estoy {cansado/cansada} |  |
+| `7fa0d8e096` | 피곤해요. | pi-gon-hae-yo. | estoy cansada |  |
 | `5ff46c8e76` | 졸려요. | jol-lyeo-yo. | tengo sueño |  |
 | `ed815b4974` | 슬퍼요. | seul-peo-yo. | estoy triste |  |
-| `28d0dd9147` | 화났어요. | hwa-na-sseo-yo. | estoy {enojado/enojada} |  |
-| `da504ad5fb` | 걱정돼요. | geok-jjeong-dwae-yo. | estoy {preocupado/preocupada} |  |
+| `28d0dd9147` | 화났어요. | hwa-na-sseo-yo. | estoy enojada |  |
+| `da504ad5fb` | 걱정돼요. | geok-jjeong-dwae-yo. | estoy preocupada |  |
 | `afd4a9fae2` | 걱정하지 마세요. | geok-jjeong-ha-ji ma-se-yo. | no te preocupes |  |
 | `59aec4c516` | -지 마세요 | -ji ma-se-yo | example in the note for: no te preocupes |  |
-| `6f46ea0a41` | 심심해요. | shim-shim-hae-yo. | estoy {aburrido/aburrida} |  |
-| `b16c47687f` | 긴장돼요. | gin-jang-dwae-yo. | estoy {nervioso/nerviosa} |  |
+| `6f46ea0a41` | 심심해요. | shim-shim-hae-yo. | estoy aburrida |  |
+| `b16c47687f` | 긴장돼요. | gin-jang-dwae-yo. | estoy nerviosa |  |
 | `e80f6fa570` | 보고 싶어요. | bo-go shi-peo-yo. | te extraño |  |
 | `80fcb28656` | 좋아해요. | jo-a-hae-yo. | me gustas |  |
 | `1287cb8828` | 사랑해요. | sa-rang-hae-yo. | te amo |  |
 | `7bc791f6eb` | 너무 설레요. | neo-mu seol-le-yo. | ¡qué emoción! |  |
 | `0f56ef2b7a` | 설레다 | seol-le-da | example in the note for: ¡qué emoción! |  |
 | `3bcb7e6d67` | 목말라요. | mong-mal-la-yo. | tengo sed |  |
-| `b0cf3f2379` | 괜찮아요? 피곤해 보여요. | gwaen-cha-na-yo? pi-gon-hae bo-yeo-yo. | conversation: ¿Estás bien? Te ves {>cansado/cansada}. |  |
-| `e6d8beca95` | 네, 좀 피곤해요. 어제 늦게 잤어요. | ne, jom pi-gon-hae-yo. eo-je neut-kke ja-sseo-yo. | conversation: Sí, estoy un poco {cansado/cansada}. Ayer me dormí tarde. |  |
+| `b0cf3f2379` | 괜찮아요? 피곤해 보여요. | gwaen-cha-na-yo? pi-gon-hae bo-yeo-yo. | conversation: ¿Estás bien? Te ves cansado. |  |
+| `e6d8beca95` | 네, 좀 피곤해요. 어제 늦게 잤어요. | ne, jom pi-gon-hae-yo. eo-je neut-kke ja-sseo-yo. | conversation: Sí, estoy un poco cansada. Ayer me dormí tarde. |  |
 | `73e7dc2c73` | 왜요? 무슨 일 있어요? | wae-yo? mu-seun nil i-sseo-yo? | conversation: ¿Por qué? ¿Pasó algo? |  |
 | `9acdede610` | 아니요, 드라마 봤어요. | a-ni-yo, deu-ra-ma bwa-sseo-yo. | conversation: No, vi una serie. |  |
 | `06a90d415c` | 하하, 걱정했어요! | ha-ha, geok-jjeong-hae-sseo-yo! | conversation: Jaja, ¡me preocupé! |  |
@@ -668,8 +668,8 @@ Save each recording with the **file name** shown (for example `1a2b3c4d5e.m4a`; 
 
 | File name | Coreano | Pronunciación | Significado | Recorded |
 |---|---|---|---|---|
-| `6f51638f2b` | 아파요. | a-pa-yo. | estoy {enfermo/enferma} |  |
-| `d9090bbedc` | 아파요 | a-pa-yo | example in the note for: estoy {enfermo/enferma} |  |
+| `6f51638f2b` | 아파요. | a-pa-yo. | estoy enferma |  |
+| `d9090bbedc` | 아파요 | a-pa-yo | example in the note for: estoy enferma |  |
 | `5d12b208e5` | 머리가 아파요. | meo-ri-ga a-pa-yo. | me duele la cabeza |  |
 | `851a318918` | 배가 아파요. | bae-ga a-pa-yo. | me duele el estómago |  |
 | `6ef1efc2e8` | 열이 나요. | yeo-ri na-yo. | tengo fiebre |  |
@@ -715,7 +715,7 @@ Save each recording with the **file name** shown (for example `1a2b3c4d5e.m4a`; 
 | `3a56b63fe6` | 지금 통화하기 어려워요. | ji-geum tong-hwa-ha-gi eo-ryeo-wo-yo. | ahora no puedo hablar |  |
 | `bd21abde07` | 잘못 거셨어요. | jal-mot kkeo-sheo-sseo-yo. | tiene el número equivocado |  |
 | `df8f7f948c` | 네, 들어가세요. | ne, deu-reo-ga-se-yo. | adiós (por teléfono) |  |
-| `fc812844b2` | 여보세요, 민준 씨 맞아요? | yeo-bo-se-yo, min-jun sshi ma-ja-yo? | conversation: ¿Bueno? ¿Habla {>Minjun/Seoyeon}? |  |
+| `fc812844b2` | 여보세요, 민준 씨 맞아요? | yeo-bo-se-yo, min-jun sshi ma-ja-yo? | conversation: ¿Bueno? ¿Habla Minjun? |  |
 | `cff1a8b01a` | 네, 맞아요. 누구세요? | ne, ma-ja-yo. nu-gu-se-yo? | conversation: Sí, así es. ¿Quién habla? |  |
 | `7e8d1264a5` | 저 하은이에요. 잘 들려요? | jeo ha-eu-ni-e-yo. jal deul-lyeo-yo? | conversation: Soy Haeun. ¿Me oyes bien? |  |
 | `fbc4ca1d32` | 잘 안 들려요. 나중에 전화할게요. | jal an deul-lyeo-yo. na-jung-e jeon-hwa-hal-kke-yo. | conversation: No te oigo bien. Te llamo luego. |  |
@@ -758,10 +758,10 @@ Save each recording with the **file name** shown (for example `1a2b3c4d5e.m4a`; 
 | `1adf8ec45d` | 일요일에 교회에 가요. | i-ryo-i-re gyo-hoe-e ga-yo. | los domingos voy a la iglesia |  |
 | `02eafa85ee` | 교회에 가요. | gyo-hoe-e ga-yo. | part of: los domingos voy a la iglesia |  |
 | `136d421299` | 성당 | seong-dang | example in the note for: los domingos voy a la iglesia |  |
-| `1d9e476742` | 저는 기독교인이에요. | jeo-neun gi-dok-kkyo-i-ni-e-yo. | soy {cristiano/cristiana} |  |
-| `d8d6a036e6` | 기독교인이에요. | gi-dok-kkyo-i-ni-e-yo. | part of: soy {cristiano/cristiana} |  |
-| `93a79946a2` | 기독교 | gi-dok-kkyo | example in the note for: soy {cristiano/cristiana} |  |
-| `a3c8e0a0b6` | 인 | in | example in the note for: soy {cristiano/cristiana} |  |
+| `1d9e476742` | 저는 기독교인이에요. | jeo-neun gi-dok-kkyo-i-ni-e-yo. | soy cristiana |  |
+| `d8d6a036e6` | 기독교인이에요. | gi-dok-kkyo-i-ni-e-yo. | part of: soy cristiana |  |
+| `93a79946a2` | 기독교 | gi-dok-kkyo | example in the note for: soy cristiana |  |
+| `a3c8e0a0b6` | 인 | in | example in the note for: soy cristiana |  |
 | `2aaeba2611` | 하나님을 믿어요. | ha-na-ni-meul mi-deo-yo. | creo en Dios |  |
 | `f0d1addc6c` | 믿어요. | mi-deo-yo. | part of: creo en Dios |  |
 | `9deb3701c8` | 믿어요 | mi-deo-yo | example in the note for: creo en Dios |  |
@@ -806,7 +806,7 @@ Save each recording with the **file name** shown (for example `1a2b3c4d5e.m4a`; 
 | `b193cf3c3f` | 제가 따라 드릴게요. | je-ga tta-ra deu-ril-kke-yo. | déjeme servirle |  |
 | `89cc04c56f` | 신발 벗어 주세요. | shin-bal beo-seo ju-se-yo. | quítese los zapatos, por favor |  |
 | `a4dd79c56e` | 안녕하세요. 오늘부터 같이 일하네요. | an-nyeong-ha-se-yo. o-neul-bu-teo ga-chi il-ha-ne-yo. | conversation: Hola. Desde hoy trabajamos juntos. |  |
-| `886205e344` | 네, 안녕하세요. 저는 서연이에요. 잘 부탁드립니다. | ne, an-nyeong-ha-se-yo. jeo-neun seo-yeo-ni-e-yo. jal bu-tak-tteu-rim-ni-da. | conversation: Sí, hola. Soy {Minjun/Seoyeon}. Cuento con usted. |  |
+| `886205e344` | 네, 안녕하세요. 저는 서연이에요. 잘 부탁드립니다. | ne, an-nyeong-ha-se-yo. jeo-neun seo-yeo-ni-e-yo. jal bu-tak-tteu-rim-ni-da. | conversation: Sí, hola. Soy Seoyeon. Cuento con usted. |  |
 | `4667f64169` | 점심 먹었어요? | jeom-shim meo-geo-sseo-yo? | conversation: ¿Ya comiste? |  |
 | `04c62f8bef` | 아니요, 아직이요. | a-ni-yo, a-ji-gi-yo. | conversation: No, todavía no. |  |
 | `f4df961992` | 그럼 같이 먹어요. 제가 살게요. | geu-reom ga-chi meo-geo-yo. je-ga sal-kke-yo. | conversation: Entonces comamos juntos. Yo invito. |  |
@@ -1102,19 +1102,19 @@ Save each recording with the **file name** shown (for example `1a2b3c4d5e.m4a`; 
 | `11e7676552` | 그런데 | geu-reon-de | pero |  |
 | `54fc126937` | 근데 | geun-de | example in the note for: pero |  |
 | `368a267ab5` | 그래서 | geu-rae-seo | por eso |  |
-| `985467c903` | 바빠서요. | ba-ppa-seo-yo. | porque estoy {ocupado/ocupada} |  |
-| `8916c95f03` | -아서 | -a-seo | example in the note for: porque estoy {ocupado/ocupada} |  |
-| `556e5e74ff` | -어서 | -eo-seo | example in the note for: porque estoy {ocupado/ocupada} |  |
+| `985467c903` | 바빠서요. | ba-ppa-seo-yo. | porque estoy ocupada |  |
+| `8916c95f03` | -아서 | -a-seo | example in the note for: porque estoy ocupada |  |
+| `556e5e74ff` | -어서 | -eo-seo | example in the note for: porque estoy ocupada |  |
 | `d0aa35ec57` | 싸고 좋아요. | ssa-go jo-a-yo. | es barato y bueno |  |
 | `21932ed7c3` | -고 | -go | example in the note for: es barato y bueno |  |
-| `e6d5734008` | 피곤하지만 행복해요. | pi-gon-ha-ji-man haeng-bo-kae-yo. | estoy {cansado/cansada}, pero estoy feliz |  |
-| `351d1cb5b3` | 행복해요. | haeng-bo-kae-yo. | part of: estoy {cansado/cansada}, pero estoy feliz |  |
-| `d7fc20ff6e` | -지만 | -ji-man | example in the note for: estoy {cansado/cansada}, pero estoy feliz |  |
+| `e6d5734008` | 피곤하지만 행복해요. | pi-gon-ha-ji-man haeng-bo-kae-yo. | estoy cansada, pero estoy feliz |  |
+| `351d1cb5b3` | 행복해요. | haeng-bo-kae-yo. | part of: estoy cansada, pero estoy feliz |  |
+| `d7fc20ff6e` | -지만 | -ji-man | example in the note for: estoy cansada, pero estoy feliz |  |
 | `7cd7c0165a` | 시간 있으면 | shi-gan i-sseu-myeon | si tienes tiempo |  |
 | `28edd866e2` | -으면 | -eu-myeon | example in the note for: si tienes tiempo |  |
 | `afcdbf9e13` | 비가 오면 안 갈 거예요. | bi-ga o-myeon an gal kkeo-ye-yo. | si llueve, no voy |  |
-| `dbb184966d` | 어렸을 때 | eo-ryeo-sseul ttae | cuando era {niño/niña} |  |
-| `5ae3a78560` | 때 | ttae | example in the note for: cuando era {niño/niña} |  |
+| `dbb184966d` | 어렸을 때 | eo-ryeo-sseul ttae | cuando era niña |  |
+| `5ae3a78560` | 때 | ttae | example in the note for: cuando era niña |  |
 | `dbcfb7cf63` | 저도요. | jeo-do-yo. | yo también |  |
 | `ace83ca333` | -도 | -do | example in the note for: yo también |  |
 | `d19f6e8a6a` | 하나만 | ha-na-man | solo uno |  |
@@ -1124,7 +1124,7 @@ Save each recording with the **file name** shown (for example `1a2b3c4d5e.m4a`; 
 | `dd1ce1cf3c` | 그럼 | geu-reom | bueno, entonces |  |
 | `253bac57c3` | 어쨌든 | eo-jjaet-tteun | de todas formas |  |
 | `7e08670b1d` | 오늘 저녁에 같이 밥 먹어요! | o-neul jeo-nyeo-ge ga-chi bam meo-geo-yo! | conversation: ¡Vamos a cenar juntos hoy! |  |
-| `e199387138` | 미안해요. 오늘은 바빠서 못 가요. | mi-an-hae-yo. o-neu-reun ba-ppa-seo mot kka-yo. | conversation: Perdón. Hoy estoy {ocupado/ocupada} y no puedo ir. |  |
+| `e199387138` | 미안해요. 오늘은 바빠서 못 가요. | mi-an-hae-yo. o-neu-reun ba-ppa-seo mot kka-yo. | conversation: Perdón. Hoy estoy ocupada y no puedo ir. |  |
 | `5afe024573` | 그럼 내일은요? | geu-reom nae-i-reun-nyo? | conversation: ¿Y mañana? |  |
 | `3f63d0338a` | 내일은 시간 있어요. 그런데 비가 오면 집에 있을 거예요. | nae-i-reun shi-gan i-sseo-yo. geu-reon-de bi-ga o-myeon ji-be i-sseul kkeo-ye-yo. | conversation: Mañana tengo tiempo. Pero si llueve, me quedo en casa. |  |
 | `333b8b7319` | 비가 와도 같이 먹어요! | bi-ga wa-do ga-chi meo-geo-yo! | conversation: Aunque llueva, ¡comamos juntos! |  |

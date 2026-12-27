@@ -959,3 +959,35 @@ return {
   "힘내세요": L("¡ánimo!", ["ánimo"]),
 };
 })();
+
+// Words of the short texts (texts.js).
+Object.assign(window.LEXICON, {
+  "영업": { en: "abierto (en servicio)", match: ["abierto"] },
+  "중": { en: "en curso, durante", match: [] },
+  "휴무": { en: "cerrado, día de descanso", match: ["cerrado"] },
+  "많이": { en: "mucho", match: ["mucho"] },
+  "버스에": { en: "en el autobús", match: ["en el autobús"] },
+  "후에": { en: "después, dentro de", match: [] },
+  "카페에": { en: "al café", match: ["al café"] },
+  "시장에": { en: "al mercado", match: ["al mercado"] },
+  "빵하고": { en: "pan y", match: ["pan"] },
+  "우유하고": { en: "leche y", match: ["leche y"] },
+  "계란이": { en: "huevos (con la partícula de sujeto)", match: ["huevos"] },
+  "토마토": { en: "tomates", match: ["tomates"] },
+  "킬로요": { en: "kilos, por favor", match: [] },
+  "생선은": { en: "el pescado (como tema)", match: ["pescado"] },
+  "사지": { en: "(no) comprar", match: [] },
+  "여기는": { en: "aquí (como tema)", match: ["aquí"] },
+  "박물관에": { en: "al museo", match: ["al museo"] },
+  "음식이": { en: "la comida (sujeto)", match: ["la comida"] },
+  "호텔에": { en: "en el hotel", match: ["en el hotel"] },
+  "난다고": { en: "que sale (열이 난다고: que tienes fiebre)", match: [] },
+  "출근하지": { en: "(no) ir al trabajo", match: ["trabajo"] },
+  "지연": { en: "Jiyeon (un nombre)", match: ["jiyeon"] },
+  "씨가": { en: "señor, señora (tras el nombre, sujeto)", match: [] },
+  "말했어요": { en: "dijo", match: ["dijo"] },
+  "지갑이": { en: "la billetera (sujeto)", match: ["billetera"] },
+  "남자가": { en: "un hombre (sujeto)", match: ["un hombre"] },
+  "지갑이에요": { en: "es una billetera", match: ["billetera"] },
+  "기뻤어요": { en: "estaba feliz", match: ["estaba feliz"] },
+});

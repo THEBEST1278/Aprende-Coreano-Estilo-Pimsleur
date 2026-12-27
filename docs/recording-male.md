@@ -1,6 +1,6 @@
 # Phrases to record: male voice
 
-For a man: these are the forms a man says. 0 of 1042 recorded so far.
+For a man: these are the forms a man says. 0 of 1056 recorded so far.
 
 How to record: a quiet room, phone about a hand's width from your mouth, normal everyday speed. Say each phrase once, the way you would in real life. Leave about half a second of silence before and after.
 
@@ -1237,3 +1237,22 @@ Save each recording with the **file name** shown (for example `1a2b3c4d5e.m4a`; 
 | `50d36272c7` | 압 | ap | name of 압 (letter) |  |
 | `30c7307a42` | 앙 | ang | name of 앙 (letter) |  |
 | `89ee069631` | 강 | gang | example for 앙: un río |  |
+
+## Short texts
+
+| File name | Coreano | Pronunciación | Significado | Recorded |
+|---|---|---|---|---|
+| `46ebdaeae2` | 영업 중 | yeong-eop jjung | Letreros en la calle: Abierto |  |
+| `0231e6c837` | 오늘 휴무 | o-neul hyu-mu | Letreros en la calle: Cerrado hoy |  |
+| `05e007ab8b` | 출구 | chul-gu | Letreros en la calle: Salida |  |
+| `5e85696c19` | 안녕하세요! 미안해요, 늦었어요. | an-nyeong-ha-se-yo! mi-an-hae-yo, neu-jeo-sseo-yo. | Un amigo que llega tarde: ¡Hola! Perdón, voy tarde. |  |
+| `8920afe336` | 비가 많이 와요. | bi-ga ma-ni wa-yo. | Un amigo que llega tarde: Está lloviendo mucho. |  |
+| `effc404cfd` | 지금 버스에 있어요. | ji-geum beo-seu-e i-sseo-yo. | Un amigo que llega tarde: Estoy en el autobús. |  |
+| `72a17aa2e3` | 십 분 후에 카페에 가요. | ship ppun hu-e ka-pe-e ga-yo. | Un amigo que llega tarde: Llego al café en diez minutos. |  |
+| `5120d7a59b` | 너무 배고파요! 나중에 봐요! | neo-mu bae-go-pa-yo! na-jung-e bwa-yo! | Un amigo que llega tarde: ¡Tengo mucha hambre! ¡Nos vemos pronto! |  |
+| `0ff1fa19bf` | 어느 날, 지연 씨가 시장에 갔어요. | eo-neu nal, ji-yeon sshi-ga shi-jang-e ga-sseo-yo. | La billetera perdida: Un día, Jiyeon fue al mercado. |  |
+| `5132e0e061` | 갑자기 말했어요. "지갑이 어디 있어요?" | gap-jja-gi mal-hae-sseo-yo. "ji-ga-bi eo-di i-sseo-yo?" | La billetera perdida: De repente dijo: «¿Dónde está mi billetera?». |  |
+| `e7bf95f3ac` | 정말 걱정했어요. | jeong-mal geok-jjeong-hae-sseo-yo. | La billetera perdida: Estaba muy preocupada. |  |
+| `1c22a0e793` | 한 남자가 말했어요. "이거 지갑이에요?" | han nam-ja-ga mal-hae-sseo-yo. "i-geo ji-ga-bi-e-yo?" | La billetera perdida: Un hombre dijo: «¿Esta es tu billetera?». |  |
+| `53f7a69212` | "네! 고마워요!" 지연 씨가 말했어요. | "ne! go-ma-wo-yo!" ji-yeon sshi-ga mal-hae-sseo-yo. | La billetera perdida: «¡Sí! ¡Gracias!», dijo Jiyeon. |  |
+| `2d17a974ff` | 결국 정말 기뻤어요. "하나님, 감사합니다!" | gyeol-guk jjeong-mal gi-ppeo-sseo-yo. "ha-na-nim, gam-sa-ham-ni-da!" | La billetera perdida: Al final estaba feliz. «¡Gracias a Dios!». |  |
